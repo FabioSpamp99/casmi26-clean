@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 656" role="img" aria-labelledby="title desc">
+<title id="title">Public and private MRR at 25 for sixteen submissions</title>
+<desc id="desc">Clean-v2 scored 0.423 public and 0.416 private. Both selected OZ entries scored 0.540 public and 0.375 private.</desc>
+<rect width="980" height="656" rx="14" fill="#101d2d"/>
+<g font-family="system-ui, sans-serif" fill="#e2edf7" font-size="15">
+<text x="24" y="36" font-size="21" font-weight="700">Public and private scores</text>
+<text x="24" y="61" fill="#a2b9cd">MRR@25  /  higher is better</text>
+<circle cx="640" cy="33" r="6" fill="#ffb687"/><text x="654" y="38">Public</text>
+<circle cx="737" cy="33" r="6" fill="#53e3c2"/><text x="751" y="38">Private</text>
+<text x="935" y="91" text-anchor="end" fill="#a2b9cd">Private</text>
+<path d="M226.0 101V635" stroke="#30455b"/>
+<text x="226.0" y="91" text-anchor="middle" fill="#a2b9cd">0.35</text>
+<path d="M373.5000000000001 101V635" stroke="#30455b"/>
+<text x="373.5000000000001" y="91" text-anchor="middle" fill="#a2b9cd">0.40</text>
+<path d="M521.0000000000001 101V635" stroke="#30455b"/>
+<text x="521.0000000000001" y="91" text-anchor="middle" fill="#a2b9cd">0.45</text>
+<path d="M668.5 101V635" stroke="#30455b"/>
+<text x="668.5" y="91" text-anchor="middle" fill="#a2b9cd">0.50</text>
+<path d="M816.0000000000002 101V635" stroke="#30455b"/>
+<text x="816.0000000000002" y="91" text-anchor="middle" fill="#a2b9cd">0.55</text>
+<rect x="14" y="108" width="948" height="28" fill="#1e3a47" rx="6"/>
+<text x="24" y="127">Clean-v2</text>
+<path d="M420.70000000000005 122H441.35" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="441.4" cy="122" r="5.6" fill="#ffb687"><title>Clean-v2 public 0.423</title></circle>
+<circle cx="420.7" cy="122" r="5.6" fill="#53e3c2"><title>Clean-v2 private 0.416</title></circle>
+<text x="935" y="127" font-family="monospace" text-anchor="end" fill="#53e3c2">0.416</text>
+<text x="24" y="157">Clean-v3</text>
+<path d="M405.95 152H494.4500000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="494.5" cy="152" r="5.6" fill="#ffb687"><title>Clean-v3 public 0.441</title></circle>
+<circle cx="405.9" cy="152" r="5.6" fill="#53e3c2"><title>Clean-v3 private 0.411</title></circle>
+<text x="935" y="157" font-family="monospace" text-anchor="end" fill="#53e3c2">0.411</text>
+<text x="24" y="187">Clean-v4</text>
+<path d="M400.04999999999995 182H521.0000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="521.0" cy="182" r="5.6" fill="#ffb687"><title>Clean-v4 public 0.450</title></circle>
+<circle cx="400.0" cy="182" r="5.6" fill="#53e3c2"><title>Clean-v4 private 0.409</title></circle>
+<text x="935" y="187" font-family="monospace" text-anchor="end" fill="#53e3c2">0.409</text>
+<text x="24" y="217">Clean-v5a</text>
+<path d="M364.6500000000001 212H488.55000000000007" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="488.6" cy="212" r="5.6" fill="#ffb687"><title>Clean-v5a public 0.439</title></circle>
+<circle cx="364.7" cy="212" r="5.6" fill="#53e3c2"><title>Clean-v5a private 0.397</title></circle>
+<text x="935" y="217" font-family="monospace" text-anchor="end" fill="#53e3c2">0.397</text>
+<text x="24" y="247">Clean-v6</text>
+<path d="M414.8 242H512.1500000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="512.2" cy="242" r="5.6" fill="#ffb687"><title>Clean-v6 public 0.447</title></circle>
+<circle cx="414.8" cy="242" r="5.6" fill="#53e3c2"><title>Clean-v6 private 0.414</title></circle>
+<text x="935" y="247" font-family="monospace" text-anchor="end" fill="#53e3c2">0.414</text>
+<text x="24" y="277">Clean-v7a</text>
+<path d="M394.15 272H488.55000000000007" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="488.6" cy="272" r="5.6" fill="#ffb687"><title>Clean-v7a public 0.439</title></circle>
+<circle cx="394.1" cy="272" r="5.6" fill="#53e3c2"><title>Clean-v7a private 0.407</title></circle>
+<text x="935" y="277" font-family="monospace" text-anchor="end" fill="#53e3c2">0.407</text>
+<text x="24" y="307">Clean-v8</text>
+<path d="M417.75 302H509.2000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="509.2" cy="302" r="5.6" fill="#ffb687"><title>Clean-v8 public 0.446</title></circle>
+<circle cx="417.8" cy="302" r="5.6" fill="#53e3c2"><title>Clean-v8 private 0.415</title></circle>
+<text x="935" y="307" font-family="monospace" text-anchor="end" fill="#53e3c2">0.415</text>
+<text x="24" y="337">Clean-v9a</text>
+<path d="M411.85 332H521.0000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="521.0" cy="332" r="5.6" fill="#ffb687"><title>Clean-v9a public 0.450</title></circle>
+<circle cx="411.9" cy="332" r="5.6" fill="#53e3c2"><title>Clean-v9a private 0.413</title></circle>
+<text x="935" y="337" font-family="monospace" text-anchor="end" fill="#53e3c2">0.413</text>
+<text x="24" y="367">Clean-v9d</text>
+<path d="M403.0 362H518.0500000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="518.1" cy="362" r="5.6" fill="#ffb687"><title>Clean-v9d public 0.449</title></circle>
+<circle cx="403.0" cy="362" r="5.6" fill="#53e3c2"><title>Clean-v9d private 0.410</title></circle>
+<text x="935" y="367" font-family="monospace" text-anchor="end" fill="#53e3c2">0.410</text>
+<text x="24" y="397">Clean-v9c</text>
+<path d="M405.95 392H512.1500000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="512.2" cy="392" r="5.6" fill="#ffb687"><title>Clean-v9c public 0.447</title></circle>
+<circle cx="405.9" cy="392" r="5.6" fill="#53e3c2"><title>Clean-v9c private 0.411</title></circle>
+<text x="935" y="397" font-family="monospace" text-anchor="end" fill="#53e3c2">0.411</text>
+<text x="24" y="427">Clean-v10b</text>
+<path d="M352.85000000000014 422H521.0000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="521.0" cy="422" r="5.6" fill="#ffb687"><title>Clean-v10b public 0.450</title></circle>
+<circle cx="352.9" cy="422" r="5.6" fill="#53e3c2"><title>Clean-v10b private 0.393</title></circle>
+<text x="935" y="427" font-family="monospace" text-anchor="end" fill="#53e3c2">0.393</text>
+<text x="24" y="457">Clean-v10a</text>
+<path d="M346.9500000000001 452H497.4000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="497.4" cy="452" r="5.6" fill="#ffb687"><title>Clean-v10a public 0.442</title></circle>
+<circle cx="347.0" cy="452" r="5.6" fill="#53e3c2"><title>Clean-v10a private 0.391</title></circle>
+<text x="935" y="457" font-family="monospace" text-anchor="end" fill="#53e3c2">0.391</text>
+<text x="24" y="487">Clean-v11b</text>
+<path d="M414.8 482H503.30000000000007" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="503.3" cy="482" r="5.6" fill="#ffb687"><title>Clean-v11b public 0.444</title></circle>
+<circle cx="414.8" cy="482" r="5.6" fill="#53e3c2"><title>Clean-v11b private 0.414</title></circle>
+<text x="935" y="487" font-family="monospace" text-anchor="end" fill="#53e3c2">0.414</text>
+<text x="24" y="517">Clean-v11a</text>
+<path d="M397.1 512H497.4000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="497.4" cy="512" r="5.6" fill="#ffb687"><title>Clean-v11a public 0.442</title></circle>
+<circle cx="397.1" cy="512" r="5.6" fill="#53e3c2"><title>Clean-v11a private 0.408</title></circle>
+<text x="935" y="517" font-family="monospace" text-anchor="end" fill="#53e3c2">0.408</text>
+<path d="M24 537H953" stroke="#41556b"/>
+<text x="24" y="563" fill="#a2b9cd" font-size="13" letter-spacing="2">SELECTED FOR JUDGING</text>
+<text x="24" y="601">B Control Consensus v4</text>
+<path d="M299.75000000000006 596H786.5000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="786.5" cy="596" r="5.6" fill="#ffb687"><title>B Control Consensus v4 public 0.540</title></circle>
+<circle cx="299.8" cy="596" r="5.6" fill="#53e3c2"><title>B Control Consensus v4 private 0.375</title></circle>
+<text x="935" y="601" font-family="monospace" text-anchor="end" fill="#53e3c2">0.375</text>
+<text x="24" y="631">Clean Control v2</text>
+<path d="M299.75000000000006 626H786.5000000000001" stroke="#728aa1" stroke-width="2.5"/>
+<circle cx="786.5" cy="626" r="5.6" fill="#ffb687"><title>Clean Control v2 public 0.540</title></circle>
+<circle cx="299.8" cy="626" r="5.6" fill="#53e3c2"><title>Clean Control v2 private 0.375</title></circle>
+<text x="935" y="631" font-family="monospace" text-anchor="end" fill="#53e3c2">0.375</text>
+</g>
+</svg>
